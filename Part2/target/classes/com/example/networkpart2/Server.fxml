@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="618.0" prefWidth="778.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.networkpart2.Server">
+   <children>
+      <ImageView fitHeight="863.0" fitWidth="1156.0" layoutX="-1.0" layoutY="-245.0" opacity="0.54" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/net2.jpg" />
+         </image>
+      </ImageView>
+      <TextField fx:id="Port" layoutX="31.0" layoutY="89.0" prefHeight="42.0" prefWidth="142.0" style="-fx-border-color: #bdc3c7; -fx-background-color: #ffffff; -fx-padding: 5px;" />
+      <Button layoutX="194.0" layoutY="87.0" mnemonicParsing="false" onAction="#onStart" prefHeight="46.0" prefWidth="150.0" style="-fx-font-size: 16px; -fx-background-radius: 20px; -fx-background-color: #1e3f34; -fx-padding: 10px;" text="Start Listening" textFill="WHITE" />
+      <ChoiceBox fx:id="interfaceBox" layoutX="30.0" layoutY="196.0" prefHeight="27.0" prefWidth="340.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7;" />
+      <Label alignment="CENTER" layoutX="22.0" layoutY="61.0" prefHeight="26.0" prefWidth="142.0" style="-fx-font-size: 20px;" text="Port Number" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label layoutX="31.0" layoutY="154.0" prefHeight="27.0" prefWidth="124.0" style="-fx-font-size: 20px;" text="InterFace" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Label alignment="CENTER" layoutX="289.0" layoutY="10.0" prefHeight="66.0" prefWidth="206.0" style="-fx-font-size: 44px;" text="server" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <TextFlow fx:id="serverMessages" layoutX="30.0" layoutY="245.0" prefHeight="277.0" prefWidth="340.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7; -fx-border-radius: 10;" />
+      <Label alignment="CENTER" layoutX="22.0" layoutY="558.0" prefHeight="34.0" prefWidth="124.0" style="-fx-font-size: 23px;" text="Status :" textFill="WHITE" />
+      <ListView fx:id="onlineUsers" layoutX="439.0" layoutY="203.0" prefHeight="278.0" prefWidth="318.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7; -fx-border-radius: 10;" />
+      <Label fx:id="status" layoutX="137.0" layoutY="557.0" prefHeight="30.0" prefWidth="480.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-border-radius: 20; -fx-border-color: white; -fx-font-size: 23px;" textFill="WHITE" />
+      <Button fx:id="addUser" layoutX="439.0" layoutY="492.0" mnemonicParsing="false" onAction="#onAddUser" prefHeight="40.0" prefWidth="318.0" style="-fx-background-color: #1e3f34; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 20px; -fx-font-family: Italic;" text="Add A New User" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font></Button>
+      <Label layoutX="523.0" layoutY="147.0" style="-fx-font-size: 29px;" text="Online Users" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+   </children>
+</AnchorPane>

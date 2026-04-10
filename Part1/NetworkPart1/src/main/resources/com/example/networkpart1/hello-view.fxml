@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="938.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.networkpart1.HelloController">
+   <children>
+      <ImageView fitHeight="938.0" fitWidth="938.0" layoutX="-1.0" layoutY="-217.0" opacity="0.52" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/net2.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="151.0" layoutY="8.0" prefHeight="30.0" prefWidth="252.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 20px;" text="Start Up Your Connection" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
+
+      <Label layoutX="56.0" layoutY="53.0" prefHeight="30.0" prefWidth="110.0" style="-fx-font-size: 18px;" text="     Local IP" textFill="#fcfcfc">
+         <font>
+            <Font name="Bernard MT Condensed" size="12.0" />
+         </font></Label>
+      <TextField fx:id="localIp" layoutX="23.0" layoutY="83.0" prefHeight="42.0" prefWidth="178.0" style="-fx-border-color: #bdc3c7; -fx-background-color: #ffffff; -fx-padding: 5px;">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+
+      <Label layoutX="71.0" layoutY="146.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 18px;" text="Local Port" textFill="WHITE" />
+      <TextField fx:id="localPort" layoutX="23.0" layoutY="177.0" prefHeight="42.0" prefWidth="178.0" style="-fx-border-color: #bdc3c7; -fx-background-color: #ffffff; -fx-padding: 5px;">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+
+      <Label layoutX="350.0" layoutY="53.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 18px;" text="Remote IP" textFill="WHITE">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="12.0" />
+         </font></Label>
+      <TextField fx:id="remoteIp" layoutX="304.0" layoutY="83.0" prefHeight="42.0" prefWidth="178.0" style="-fx-border-color: #bdc3c7; -fx-background-color: #ffffff; -fx-padding: 5px;">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+
+      <Label layoutX="341.0" layoutY="146.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 18px;" text="Remote Port" textFill="WHITE" />
+      <TextField fx:id="remotePort" layoutX="304.0" layoutY="177.0" prefHeight="42.0" prefWidth="178.0" style="-fx-border-color: #bdc3c7; -fx-background-color: #ffffff; -fx-padding: 5px;">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+
+      <Label layoutX="580.0" layoutY="53.0" prefHeight="27.0" prefWidth="163.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 18px;" text="Available Interface" textFill="WHITE" />
+      <ChoiceBox fx:id="interfaceBox" layoutX="564.0" layoutY="90.0" prefHeight="27.0" prefWidth="178.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7;" />
+
+      <Label layoutX="237.0" layoutY="231.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 20px;" text="Chat" textFill="WHITE" />
+      <ListView fx:id="chatField" layoutX="22.0" layoutY="262.0" prefHeight="143.0" prefWidth="510.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7;" />
+
+      <Label layoutX="29.0" layoutY="505.0" style="-fx-font-family: 'Book Antiqua Bold Italic'; -fx-font-size: 20px;" text="Send Message" textFill="WHITE" />
+      <TextArea fx:id="sendMessageField" layoutX="23.0" layoutY="535.0" prefHeight="118.0" prefWidth="510.0" style="-fx-background-color: #ffffff; -fx-border-color: #bdc3c7;">
+         <font>
+            <Font size="15.0" />
+         </font></TextArea>
+
+      <Button fx:id="sendMsg" layoutX="558.0" layoutY="543.0" onAction="#onSendButton" prefHeight="45.0" prefWidth="104.0" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Send" />
+      <Button fx:id="testMsg" layoutX="558.0" layoutY="604.0" onAction="#TestButtonActionPerformed" prefHeight="45.0" prefWidth="104.0" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Test" />
+      <Button layoutX="564.0" layoutY="160.0" onAction="#onStartButton" prefHeight="63.0" prefWidth="178.0" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Start Listening">
+         <font>
+            <Font name="Bodoni MT Black" size="12.0" />
+         </font></Button>
+      <Button fx:id="deleteConv" layoutX="23.0" layoutY="428.0" onAction="#onDeleteAllButtonClick" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Delete Conversation" />
+      <Button fx:id="deleteMsg" layoutX="211.0" layoutY="428.0" onAction="#onDeleteButtonClick" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Delete Message" />
+      <Button fx:id="archiveMsg" layoutX="373.0" layoutY="428.0" onAction="#onArchiveButtonClick" style="-fx-background-color: #1e3f34; -fx-text-fill: #ffffff; -fx-font-size: 16px; -fx-padding: 10px; -fx-background-radius: 15px;" text="Archived Messages" />
+
+      <Label layoutX="29.0" layoutY="673.0" style="-fx-font-size: 18px;" text="Status:" textFill="WHITE" />
+      <Label fx:id="status" layoutX="96.0" layoutY="678.0" prefHeight="24.0" prefWidth="569.0" style="-fx-font-size: 15px; -fx-border-color: white; -fx-border-radius: 20; -fx-text-fill: #34495e;" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font size="19.0" />
+         </font></Label>
+   </children>
+</AnchorPane>
